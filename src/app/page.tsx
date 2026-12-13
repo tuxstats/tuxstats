@@ -1,69 +1,75 @@
-import Image from "next/image";
+import React from "react";
+import Link from "next/link";
+import { ArrowRight, BarChart3, Users } from "lucide-react";
+import { HeroVisual } from "@/components/hero/HeroVisual";
+import { StatsOverview } from "@/components/statistics/StatsOverview";
+import { WhatWeDo } from "@/components/home/WhatWeDo";
+import { FeaturedResearch } from "@/components/research/FeaturedResearch";
+import { CommunityCtaSection } from "@/components/home/CommunityCtaSection";
 
-export default function Home() {
+export default function HomePage() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <>
+      {/* Hero Section */}
+      <section className="relative overflow-hidden bg-research-grid py-16 sm:py-24">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
+            {/* Left Copy */}
+            <div className="lg:col-span-6">
+              <div className="inline-flex items-center gap-2 rounded-sm border border-[#243330] bg-[#0C1518] px-3 py-1.5 font-mono text-[11px] tracking-widest text-[#9BEE50] uppercase">
+                <span className="h-1.5 w-1.5 rounded-full bg-[#9BEE50]" aria-hidden="true" />
+                INDEPENDENT • OPEN • COMMUNITY-DRIVEN
+              </div>
+
+              <h1 className="mt-6 font-heading text-4xl font-bold tracking-tight text-[#F5F7F4] sm:text-5xl lg:text-[56px] lg:leading-[1.08]">
+                Understanding the Linux Ecosystem.
+              </h1>
+
+              <p className="mt-6 max-w-xl text-base leading-relaxed text-[#A4B0AA] sm:text-lg">
+                TuxStats is an independent initiative to collect, analyse and share
+                reliable data about Linux usage, open-source adoption, and the
+                communities that power it.
+              </p>
+
+              <div className="mt-8 flex flex-wrap items-center gap-4">
+                <Link
+                  href="/insights"
+                  className="inline-flex items-center gap-2 rounded-sm bg-[#9BEE50] px-5 py-3 text-sm font-semibold text-[#050B0D] transition-colors hover:bg-[#a9f368]"
+                >
+                  <BarChart3 className="h-4 w-4" aria-hidden="true" />
+                  Explore the Latest Stats
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
+                <Link
+                  href="/community"
+                  className="inline-flex items-center gap-2 rounded-sm border border-[#324743] bg-[#0C1518] px-5 py-3 text-sm font-semibold text-[#F5F7F4] transition-colors hover:border-[#9BEE50]/60 hover:text-[#9BEE50]"
+                >
+                  <Users className="h-4 w-4" aria-hidden="true" />
+                  Join the Community
+                </Link>
+              </div>
+
+              <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-[#243330] pt-6 font-mono text-xs text-[#6F7D77]">
+                <span>FOUNDED IN BANGLADESH</span>
+                <span>•</span>
+                <span>GLOBAL RESEARCH SCOPE</span>
+                <span>•</span>
+                <span>OPEN METHODOLOGY</span>
+              </div>
+            </div>
+
+            {/* Right Abstract Node-Penguin Visual */}
+            <div className="lg:col-span-6">
+              <HeroVisual />
+            </div>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+      </section>
+
+      <StatsOverview />
+      <WhatWeDo />
+      <FeaturedResearch />
+      <CommunityCtaSection />
+    </>
   );
 }
