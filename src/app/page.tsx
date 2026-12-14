@@ -4,8 +4,10 @@ import { ArrowRight } from "lucide-react";
 import { StatsOverview } from "@/components/statistics/StatsOverview";
 import { WhatWeDo } from "@/components/home/WhatWeDo";
 import { FeaturedResearch } from "@/components/research/FeaturedResearch";
-import { CommunityCtaSection } from "@/components/home/CommunityCtaSection";
+import { WaysToHelp } from "@/components/home/WaysToHelp";
+import { DistroWall } from "@/components/home/DistroWall";
 import { Partners } from "@/components/home/Partners";
+import { Mission } from "@/components/home/Mission";
 import { RecentResearch } from "@/components/home/RecentResearch";
 import { SurveyAnnouncement } from "@/components/home/SurveyAnnouncement";
 
@@ -39,7 +41,27 @@ export default function HomePage() {
               className="animate-rise mt-6 font-heading text-4xl font-bold tracking-tight text-[#121A15] sm:text-5xl lg:text-6xl lg:leading-[1.05]"
               style={{ animationDelay: "80ms" }}
             >
-              Open data on how people actually use Linux.
+              Open data on how people{" "}
+              <span className="relative inline-block">
+                actually use
+                <svg
+                  className="absolute -bottom-2 left-0 h-3 w-full text-[#F2B33D]"
+                  viewBox="0 0 200 12"
+                  preserveAspectRatio="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M2 8 C 50 2, 150 2, 198 7"
+                    pathLength={1}
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="5"
+                    strokeLinecap="round"
+                    className="animate-draw"
+                  />
+                </svg>
+              </span>{" "}
+              Linux.
             </h1>
 
             <p
@@ -65,6 +87,17 @@ export default function HomePage() {
                 Join the community
               </Link>
             </div>
+
+            <p
+              className="animate-rise mt-10 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-[#6E7872]"
+              style={{ animationDelay: "320ms" }}
+            >
+              <span lang="bn" className="font-bangla text-base font-semibold text-[#121A15]">
+                লিনাক্স সবার জন্য
+              </span>
+              <span aria-hidden="true">·</span>
+              <span>Linux for everyone. A non-profit, run with the community.</span>
+            </p>
           </div>
 
           <div className="animate-rise lg:col-span-6" style={{ animationDelay: "200ms" }}>
@@ -104,12 +137,14 @@ export default function HomePage() {
       </section>
 
       <Partners />
+      <Mission />
       <SurveyAnnouncement />
+      <DistroWall />
       <StatsOverview />
       <WhatWeDo />
       <FeaturedResearch />
       <RecentResearch />
-      <CommunityCtaSection />
+      <WaysToHelp />
     </>
   );
 }

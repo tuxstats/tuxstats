@@ -1,6 +1,6 @@
 import React from "react";
 import Image from "next/image";
-import { ArrowUpRight, Terminal } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { FadeIn } from "@/components/ui/MotionPrimitives";
 
 // ponytail: hand-picked list, pull from the arXiv API at build time if this needs to stay fresh
@@ -63,18 +63,17 @@ export function RecentResearch() {
             </h2>
             <p className="mt-4 leading-relaxed text-[#4B5751]">Linux and systems papers from arXiv worth reading.</p>
           <FadeIn delay={0.1} className="mt-8">
-            <figure className="group relative overflow-hidden rounded-lg">
+            <figure className="rotate-2 rounded-md bg-white p-3 pb-4 shadow-[0_12px_40px_-12px_rgba(18,26,21,0.3)] ring-1 ring-[#E4E7E0] transition-transform duration-500 hover:rotate-0">
               <Image
                 src="/images/thinkpad-cachyos-desk.jpg"
                 alt="A ThinkPad with a CachyOS sticker on a desk, wired up to a TX50 Pro TV box next to a tablet"
                 width={1448}
                 height={1086}
                 sizes="(min-width: 1024px) 30vw, 100vw"
-                className="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                className="aspect-[4/3] w-full rounded-sm object-cover"
               />
-              <figcaption className="absolute bottom-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-black/45 px-2.5 py-1 text-[11px] font-medium text-white backdrop-blur-md">
-                <Terminal className="h-3 w-3" aria-hidden="true" />
-                CachyOS on a ThinkPad
+              <figcaption className="mt-3 px-1 font-hand text-xl leading-tight text-[#4B5751]">
+                Data Collection
               </figcaption>
             </figure>
           </FadeIn>

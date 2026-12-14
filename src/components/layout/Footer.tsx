@@ -37,7 +37,7 @@ export function Footer() {
               </div>
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-[#4B5751]">
-              Independent Linux research, based in Bangladesh.
+              A non-profit for Linux research and community in Bangladesh.
             </p>
           </div>
 

@@ -1,6 +1,5 @@
 import React from "react";
 import Image from "next/image";
-import { MapPin } from "lucide-react";
 import { FadeIn } from "@/components/ui/MotionPrimitives";
 
 const PILLARS = [
@@ -86,18 +85,17 @@ export function WhatWeDo() {
             Linux get more out of it.
           </p>
           <FadeIn delay={0.1} className="mt-8">
-            <figure className="group relative overflow-hidden rounded-lg">
+            <figure className="-rotate-2 rounded-md bg-white p-3 pb-4 shadow-[0_12px_40px_-12px_rgba(18,26,21,0.3)] ring-1 ring-[#E4E7E0] transition-transform duration-500 hover:rotate-0">
               <Image
                 src="/images/daffodil-auditorium-talk.jpg"
                 alt="A speaker at a Daffodil International University podium presenting to students in an auditorium, with guests seated on stage"
                 width={1600}
                 height={1200}
                 sizes="(min-width: 1024px) 30vw, 100vw"
-                className="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                className="aspect-[4/3] w-full rounded-sm object-cover"
               />
-              <figcaption className="absolute bottom-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-black/45 px-2.5 py-1 text-[11px] font-medium text-white backdrop-blur-md">
-                <MapPin className="h-3 w-3" aria-hidden="true" />
-                Daffodil International University
+              <figcaption className="mt-3 px-1 font-hand text-xl leading-tight text-[#4B5751]">
+                A talk at Daffodil International University
               </figcaption>
             </figure>
           </FadeIn>

@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
 import { FadeIn } from "@/components/ui/MotionPrimitives";
 
 // Figures come from the survey protocol in src/data/research.ts, keep them in sync.
@@ -10,6 +10,14 @@ const FACTS = [
   { value: "বাংলা / EN", label: "bilingual questionnaire" },
   { value: "0", label: "personal data published" },
 ];
+
+// Status mirrors the protocol in src/data/research.ts (v0.9 draft, community review underway).
+const ROADMAP = [
+  { title: "Protocol drafted", body: "Survey design v0.9 is written.", state: "done" },
+  { title: "Community review", body: "User groups and researchers are reviewing the questions.", state: "now" },
+  { title: "Survey opens", body: "Online, in Bangla or English, on any device.", state: "next" },
+  { title: "Open results", body: "Findings and the anonymised dataset, free for anyone.", state: "next" },
+] as const;
 
 const TOPICS = ["Distros", "Desktops", "Hardware", "Dual-boot", "Barriers to adoption", "Community"];
 
@@ -83,6 +91,47 @@ export function SurveyAnnouncement() {
             </FadeIn>
           ))}
         </div>
+        </div>
+
+        <div className="lg:col-span-12">
+          <h3 className="font-heading text-sm font-semibold text-white/60">Road to launch</h3>
+          <ol className="relative mt-8 grid grid-cols-1 gap-8 sm:grid-cols-4 sm:gap-6">
+            {/* track + progress (up to the current step) */}
+            <span className="absolute top-[11px] right-0 left-0 hidden h-px bg-white/15 sm:block" aria-hidden="true" />
+            <span
+              className="animate-grow-x absolute top-[11px] left-0 hidden h-px w-[37.5%] bg-[#6FD08C] sm:block"
+              style={{ animationDelay: "300ms" }}
+              aria-hidden="true"
+            />
+            {ROADMAP.map((step, i) => (
+              <li key={step.title} className="relative">
+                <FadeIn delay={0.15 + i * 0.1}>
+                  {step.state === "done" ? (
+                    <span className="relative flex h-6 w-6 items-center justify-center rounded-full bg-[#6FD08C] text-[#121A15]">
+                      <Check className="h-3.5 w-3.5" strokeWidth={3} aria-hidden="true" />
+                    </span>
+                  ) : step.state === "now" ? (
+                    <span className="relative flex h-6 w-6 items-center justify-center">
+                      <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#F2B33D] opacity-50" />
+                      <span className="relative h-6 w-6 rounded-full border-4 border-[#121A15] bg-[#F2B33D] ring-2 ring-[#F2B33D]" />
+                    </span>
+                  ) : (
+                    <span className="relative block h-6 w-6 rounded-full border-2 border-white/25 bg-[#121A15]" />
+                  )}
+                  <p className="mt-4 flex items-baseline gap-2 font-heading font-semibold">
+                    {step.title}
+                    {step.state === "now" && (
+                      <span className="font-hand text-lg font-medium text-[#F2B33D]">we&apos;re here</span>
+                    )}
+                  </p>
+                  <p className="mt-1 text-sm leading-relaxed text-white/60">{step.body}</p>
+                  <span className="sr-only">
+                    {step.state === "done" ? "Done" : step.state === "now" ? "In progress" : "Upcoming"}
+                  </span>
+                </FadeIn>
+              </li>
+            ))}
+          </ol>
         </div>
       </div>
     </section>
