@@ -1,4 +1,6 @@
 import React from "react";
+import Image from "next/image";
+import { MapPin } from "lucide-react";
 import { FadeIn } from "@/components/ui/MotionPrimitives";
 
 const PILLARS = [
@@ -83,6 +85,22 @@ export function WhatWeDo() {
             Collect the data, publish it openly, and help the people who use
             Linux get more out of it.
           </p>
+          <FadeIn delay={0.1} className="mt-8">
+            <figure className="group relative overflow-hidden rounded-lg">
+              <Image
+                src="/images/daffodil-auditorium-talk.jpg"
+                alt="A speaker at a Daffodil International University podium presenting to students in an auditorium, with guests seated on stage"
+                width={1600}
+                height={1200}
+                sizes="(min-width: 1024px) 30vw, 100vw"
+                className="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-105"
+              />
+              <figcaption className="absolute bottom-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-black/45 px-2.5 py-1 text-[11px] font-medium text-white backdrop-blur-md">
+                <MapPin className="h-3 w-3" aria-hidden="true" />
+                Daffodil International University
+              </figcaption>
+            </figure>
+          </FadeIn>
         </div>
 
         {/* 2x2 Asymmetric Pillars */}

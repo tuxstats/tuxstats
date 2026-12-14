@@ -43,25 +43,16 @@ export function CommunityCtaSection() {
               </div>
             </div>
 
-            <div className="grid grid-cols-2 gap-3 lg:col-span-5">
-              {[
-                { label: "Developers", desc: "Data tooling & web" },
-                { label: "Researchers", desc: "Survey design & review" },
-                { label: "Students", desc: "Campus LUG chapters" },
-                { label: "Institutions", desc: "Joint academic studies" },
-              ].map((item) => (
-                <div
-                  key={item.label}
-                  className="rounded-sm border border-[#E4E7E0] bg-[#FBFBF8]/80 p-4"
-                >
-                  <p className="font-heading text-sm font-semibold text-[#121A15]">
-                    {item.label}
-                  </p>
-                  <p className="mt-1 font-mono text-[11px] text-[#4B5751]">
-                    {item.desc}
-                  </p>
-                </div>
-              ))}
+            <div className="lg:col-span-5">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/images/community.svg"
+                alt="Three people at a workshop table with laptops, a chart on the whiteboard behind them"
+                width={640}
+                height={480}
+                loading="lazy"
+                className="w-full rounded-xl transition-transform duration-500 hover:scale-[1.02]"
+              />
             </div>
           </div>
         </div>

@@ -7,6 +7,7 @@ import { FeaturedResearch } from "@/components/research/FeaturedResearch";
 import { CommunityCtaSection } from "@/components/home/CommunityCtaSection";
 import { Partners } from "@/components/home/Partners";
 import { RecentResearch } from "@/components/home/RecentResearch";
+import { SurveyAnnouncement } from "@/components/home/SurveyAnnouncement";
 
 // ponytail: sample numbers for the hero terminal only, swap for survey output once published
 const SAMPLE = [
@@ -26,11 +27,11 @@ export default function HomePage() {
         <div className="relative mx-auto grid max-w-7xl grid-cols-1 items-center gap-14 px-4 py-20 sm:px-6 sm:py-28 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-6">
             <Link
-              href="/research/bangladesh-linux-user-survey"
+              href="#survey"
               className="animate-rise inline-flex items-center gap-2 rounded-full border border-[#E4E7E0] bg-white px-3 py-1 text-xs text-[#4B5751] shadow-sm transition-colors hover:border-[#1F7A3D]/40"
             >
-              <span className="rounded-full bg-[#1F7A3D]/10 px-2 py-0.5 font-medium text-[#1F7A3D]">New</span>
-              Bangladesh Linux User Survey 2026
+              <span className="rounded-full bg-[#1F7A3D]/10 px-2 py-0.5 font-medium text-[#1F7A3D]">Soon</span>
+              Bangladesh Linux Survey 2026
               <ArrowRight className="h-3 w-3" aria-hidden="true" />
             </Link>
 
@@ -103,6 +104,7 @@ export default function HomePage() {
       </section>
 
       <Partners />
+      <SurveyAnnouncement />
       <StatsOverview />
       <WhatWeDo />
       <FeaturedResearch />
