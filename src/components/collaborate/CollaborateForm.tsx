@@ -62,17 +62,17 @@ export function CollaborateForm() {
     return (
       <div
         role="status"
-        className="rounded-sm border border-[#55C95A]/50 bg-[#55C95A]/10 p-8"
+        className="rounded-sm border border-[#3D8B50]/50 bg-[#3D8B50]/10 p-8"
       >
         <div className="flex items-start gap-3">
-          <CheckCircle2 className="mt-0.5 h-6 w-6 shrink-0 text-[#9BEE50]" aria-hidden="true" />
+          <CheckCircle2 className="mt-0.5 h-6 w-6 shrink-0 text-[#1F7A3D]" aria-hidden="true" />
           <div>
-            <h3 className="font-heading text-xl font-semibold text-[#F5F7F4]">
+            <h3 className="font-heading text-xl font-semibold text-[#121A15]">
               Collaboration Inquiry Recorded
             </h3>
-            <p className="mt-2 text-sm leading-relaxed text-[#A4B0AA]">
-              Thank you, <span className="text-[#F5F7F4]">{form.name}</span>. Your
-              proposal for <span className="text-[#9BEE50]">{form.collaborationType}</span>{" "}
+            <p className="mt-2 text-sm leading-relaxed text-[#4B5751]">
+              Thank you, <span className="text-[#121A15]">{form.name}</span>. Your
+              proposal for <span className="text-[#1F7A3D]">{form.collaborationType}</span>{" "}
               has been validated. Note: As this is an open-source research portal
               preview, no external email backend is wired yet—formal contact
               endpoints will be published with our first survey release.
@@ -83,7 +83,7 @@ export function CollaborateForm() {
                 setForm(INITIAL_FORM);
                 setStatus("idle");
               }}
-              className="mt-5 rounded-sm border border-[#324743] bg-[#050B0D] px-4 py-2 font-mono text-xs text-[#F5F7F4] hover:border-[#9BEE50]"
+              className="mt-5 rounded-sm border border-[#CBD1C7] bg-[#FBFBF8] px-4 py-2 font-mono text-xs text-[#121A15] hover:border-[#1F7A3D]"
             >
               Submit another inquiry
             </button>
@@ -97,7 +97,7 @@ export function CollaborateForm() {
     <form
       onSubmit={handleSubmit}
       noValidate
-      className="space-y-5 rounded-sm border border-[#243330] bg-[#101C1F] p-6 sm:p-8"
+      className="space-y-5 rounded-sm border border-[#E4E7E0] bg-[#FFFFFF] p-6 sm:p-8"
     >
       {status === "error" && Object.keys(errors).length > 0 && (
         <div
@@ -113,7 +113,7 @@ export function CollaborateForm() {
         <div>
           <label
             htmlFor="collab-name"
-            className="block font-mono text-xs text-[#A4B0AA] uppercase"
+            className="block font-mono text-xs text-[#4B5751] uppercase"
           >
             Full Name *
           </label>
@@ -123,7 +123,7 @@ export function CollaborateForm() {
             value={form.name}
             onChange={(e) => setForm({ ...form, name: e.target.value })}
             aria-invalid={Boolean(errors.name)}
-            className="mt-2 w-full rounded-sm border border-[#243330] bg-[#050B0D] px-3.5 py-2.5 text-sm text-[#F5F7F4] focus:border-[#9BEE50] focus:outline-none"
+            className="mt-2 w-full rounded-sm border border-[#E4E7E0] bg-[#FBFBF8] px-3.5 py-2.5 text-sm text-[#121A15] focus:border-[#1F7A3D] focus:outline-none"
             placeholder="Your name"
           />
           {errors.name && (
@@ -134,7 +134,7 @@ export function CollaborateForm() {
         <div>
           <label
             htmlFor="collab-email"
-            className="block font-mono text-xs text-[#A4B0AA] uppercase"
+            className="block font-mono text-xs text-[#4B5751] uppercase"
           >
             Email Address *
           </label>
@@ -144,7 +144,7 @@ export function CollaborateForm() {
             value={form.email}
             onChange={(e) => setForm({ ...form, email: e.target.value })}
             aria-invalid={Boolean(errors.email)}
-            className="mt-2 w-full rounded-sm border border-[#243330] bg-[#050B0D] px-3.5 py-2.5 text-sm text-[#F5F7F4] focus:border-[#9BEE50] focus:outline-none"
+            className="mt-2 w-full rounded-sm border border-[#E4E7E0] bg-[#FBFBF8] px-3.5 py-2.5 text-sm text-[#121A15] focus:border-[#1F7A3D] focus:outline-none"
             placeholder="you@institution.edu"
           />
           {errors.email && (
@@ -157,7 +157,7 @@ export function CollaborateForm() {
         <div>
           <label
             htmlFor="collab-org"
-            className="block font-mono text-xs text-[#A4B0AA] uppercase"
+            className="block font-mono text-xs text-[#4B5751] uppercase"
           >
             Organisation / University / Community *
           </label>
@@ -167,7 +167,7 @@ export function CollaborateForm() {
             value={form.organization}
             onChange={(e) => setForm({ ...form, organization: e.target.value })}
             aria-invalid={Boolean(errors.organization)}
-            className="mt-2 w-full rounded-sm border border-[#243330] bg-[#050B0D] px-3.5 py-2.5 text-sm text-[#F5F7F4] focus:border-[#9BEE50] focus:outline-none"
+            className="mt-2 w-full rounded-sm border border-[#E4E7E0] bg-[#FBFBF8] px-3.5 py-2.5 text-sm text-[#121A15] focus:border-[#1F7A3D] focus:outline-none"
             placeholder="e.g., University LUG or Independent"
           />
           {errors.organization && (
@@ -178,7 +178,7 @@ export function CollaborateForm() {
         <div>
           <label
             htmlFor="collab-audience"
-            className="block font-mono text-xs text-[#A4B0AA] uppercase"
+            className="block font-mono text-xs text-[#4B5751] uppercase"
           >
             Partner Category
           </label>
@@ -186,7 +186,7 @@ export function CollaborateForm() {
             id="collab-audience"
             value={form.audienceType}
             onChange={(e) => setForm({ ...form, audienceType: e.target.value })}
-            className="mt-2 w-full rounded-sm border border-[#243330] bg-[#050B0D] px-3.5 py-2.5 text-sm text-[#F5F7F4] focus:border-[#9BEE50] focus:outline-none"
+            className="mt-2 w-full rounded-sm border border-[#E4E7E0] bg-[#FBFBF8] px-3.5 py-2.5 text-sm text-[#121A15] focus:border-[#1F7A3D] focus:outline-none"
           >
             <option>University / Academic</option>
             <option>Research Institution</option>
@@ -202,7 +202,7 @@ export function CollaborateForm() {
       <div>
         <label
           htmlFor="collab-type"
-          className="block font-mono text-xs text-[#A4B0AA] uppercase"
+          className="block font-mono text-xs text-[#4B5751] uppercase"
         >
           Collaboration Track
         </label>
@@ -210,7 +210,7 @@ export function CollaborateForm() {
           id="collab-type"
           value={form.collaborationType}
           onChange={(e) => setForm({ ...form, collaborationType: e.target.value })}
-          className="mt-2 w-full rounded-sm border border-[#243330] bg-[#050B0D] px-3.5 py-2.5 text-sm text-[#F5F7F4] focus:border-[#9BEE50] focus:outline-none"
+          className="mt-2 w-full rounded-sm border border-[#E4E7E0] bg-[#FBFBF8] px-3.5 py-2.5 text-sm text-[#121A15] focus:border-[#1F7A3D] focus:outline-none"
         >
           <option>Joint Research</option>
           <option>Survey Distribution</option>
@@ -225,7 +225,7 @@ export function CollaborateForm() {
       <div>
         <label
           htmlFor="collab-message"
-          className="block font-mono text-xs text-[#A4B0AA] uppercase"
+          className="block font-mono text-xs text-[#4B5751] uppercase"
         >
           Proposal Details *
         </label>
@@ -235,7 +235,7 @@ export function CollaborateForm() {
           value={form.message}
           onChange={(e) => setForm({ ...form, message: e.target.value })}
           aria-invalid={Boolean(errors.message)}
-          className="mt-2 w-full rounded-sm border border-[#243330] bg-[#050B0D] px-3.5 py-2.5 text-sm text-[#F5F7F4] focus:border-[#9BEE50] focus:outline-none"
+          className="mt-2 w-full rounded-sm border border-[#E4E7E0] bg-[#FBFBF8] px-3.5 py-2.5 text-sm text-[#121A15] focus:border-[#1F7A3D] focus:outline-none"
           placeholder="Tell us about your research goals, community reach, or event idea..."
         />
         {errors.message && (
@@ -246,7 +246,7 @@ export function CollaborateForm() {
       <button
         type="submit"
         disabled={status === "submitting"}
-        className="inline-flex items-center gap-2 rounded-sm bg-[#9BEE50] px-6 py-3 text-sm font-semibold text-[#050B0D] transition-colors hover:bg-[#a9f368] disabled:opacity-60"
+        className="inline-flex items-center gap-2 rounded-sm bg-[#1F7A3D] px-6 py-3 text-sm font-semibold text-[#FBFBF8] transition-colors hover:bg-[#17562D] disabled:opacity-60"
       >
         {status === "submitting" ? (
           <>

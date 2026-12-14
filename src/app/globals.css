@@ -1,17 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --bg-main: #050b0d;
-  --bg-secondary: #0c1518;
-  --bg-card: #101c1f;
-  --bg-elevated: #152428;
-  --accent-primary: #9bee50;
-  --accent-secondary: #55c95a;
-  --text-primary: #f5f7f4;
-  --text-secondary: #a4b0aa;
-  --text-muted: #6f7d77;
-  --border-subtle: #243330;
-  --border-strong: #324743;
+  --bg-main: #FBFBF8;
+  --bg-secondary: #F3F4EF;
+  --bg-card: #FFFFFF;
+  --bg-elevated: #F7F8F4;
+  --accent-primary: #1F7A3D;
+  --accent-secondary: #3D8B50;
+  --text-primary: #121A15;
+  --text-secondary: #4B5751;
+  --text-muted: #6E7872;
+  --border-subtle: #E4E7E0;
+  --border-strong: #CBD1C7;
 }
 
 @theme inline {
@@ -54,12 +54,12 @@ h1, h2, h3, h4, h5, h6 {
 .bg-research-grid {
   background-size: 48px 48px;
   background-image:
-    linear-gradient(to right, rgba(36, 51, 48, 0.28) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(36, 51, 48, 0.28) 1px, transparent 1px);
+    linear-gradient(to right, rgba(18, 26, 21, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(18, 26, 21, 0.05) 1px, transparent 1px);
 }
 
 .bg-dot-matrix {
-  background-image: radial-gradient(rgba(164, 176, 170, 0.16) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(18, 26, 21, 0.08) 1px, transparent 1px);
   background-size: 20px 20px;
 }
 
@@ -71,8 +71,8 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Selection */
 ::selection {
-  background-color: rgba(155, 238, 80, 0.22);
-  color: #f5f7f4;
+  background-color: rgba(31, 122, 61, 0.18);
+  color: #121A15;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -87,3 +87,24 @@ h1, h2, h3, h4, h5, h6 {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Motion */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes grow-x {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes marquee {
+  to { transform: translateX(-50%); }
+}
+@keyframes blink {
+  50% { opacity: 0; }
+}
+.animate-rise { animation: rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.animate-grow-x { transform-origin: left; animation: grow-x 0.9s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.animate-marquee { animation: marquee 28s linear infinite; }
+.animate-marquee:hover { animation-play-state: paused; }
+.animate-blink { animation: blink 1s steps(1) infinite; }

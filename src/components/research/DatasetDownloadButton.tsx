@@ -30,7 +30,7 @@ export function DatasetDownloadButton({
     <button
       type="button"
       onClick={handleDownload}
-      className="inline-flex items-center gap-2 rounded-sm border border-[#9BEE50]/40 bg-[#9BEE50]/10 px-4 py-2.5 font-mono text-xs font-medium text-[#9BEE50] transition-colors hover:bg-[#9BEE50]/20"
+      className="inline-flex items-center gap-2 rounded-sm border border-[#1F7A3D]/40 bg-[#1F7A3D]/10 px-4 py-2.5 font-mono text-xs font-medium text-[#1F7A3D] transition-colors hover:bg-[#1F7A3D]/20"
     >
       <Download className="h-4 w-4" aria-hidden="true" />
       Download Sample Schema ({filename})

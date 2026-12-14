@@ -10,21 +10,21 @@ export const metadata: Metadata = {
 export default function PrivacyPage() {
   return (
     <div className="mx-auto max-w-4xl px-4 py-14 sm:px-6 lg:px-8">
-      <header className="border-b border-[#243330] pb-8">
-        <p className="font-mono text-xs tracking-widest text-[#9BEE50] uppercase">
+      <header className="border-b border-[#E4E7E0] pb-8">
+        <p className="font-mono text-xs tracking-widest text-[#1F7A3D] uppercase">
           Data Ethics &amp; Participant Protection
         </p>
-        <h1 className="mt-3 font-heading text-4xl font-bold tracking-tight text-[#F5F7F4]">
+        <h1 className="mt-3 font-heading text-4xl font-bold tracking-tight text-[#121A15]">
           Privacy Policy
         </h1>
-        <p className="mt-3 font-mono text-xs text-[#A4B0AA]">
+        <p className="mt-3 font-mono text-xs text-[#4B5751]">
           Policy Version 1.0 • Effective 2026
         </p>
       </header>
 
-      <div className="mt-10 space-y-8 text-base leading-relaxed text-[#A4B0AA]">
+      <div className="mt-10 space-y-8 text-base leading-relaxed text-[#4B5751]">
         <section>
-          <h2 className="font-heading text-xl font-semibold text-[#F5F7F4]">
+          <h2 className="font-heading text-xl font-semibold text-[#121A15]">
             1. Research Minimalism
           </h2>
           <p className="mt-2">
@@ -35,7 +35,7 @@ export default function PrivacyPage() {
         </section>
 
         <section>
-          <h2 className="font-heading text-xl font-semibold text-[#F5F7F4]">
+          <h2 className="font-heading text-xl font-semibold text-[#121A15]">
             2. Survey Participant Anonymity
           </h2>
           <p className="mt-2">
@@ -47,7 +47,7 @@ export default function PrivacyPage() {
         </section>
 
         <section>
-          <h2 className="font-heading text-xl font-semibold text-[#F5F7F4]">
+          <h2 className="font-heading text-xl font-semibold text-[#121A15]">
             3. Open Datasets &amp; Aggregation
           </h2>
           <p className="mt-2">
@@ -58,7 +58,7 @@ export default function PrivacyPage() {
         </section>
 
         <section>
-          <h2 className="font-heading text-xl font-semibold text-[#F5F7F4]">
+          <h2 className="font-heading text-xl font-semibold text-[#121A15]">
             4. Contact &amp; Collaboration Inquiries
           </h2>
           <p className="mt-2">

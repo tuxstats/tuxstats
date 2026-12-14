@@ -40,8 +40,8 @@ const GEO_OPTIONS: GeoFilter[] = [
 const PERIOD_OPTIONS: PeriodFilter[] = ["2026 Baseline", "2025–2026 Cohort"];
 
 const CHART_PALETTE = [
-  "#9BEE50",
-  "#55C95A",
+  "#1F7A3D",
+  "#3D8B50",
   "#3BA573",
   "#2F807A",
   "#5D9E8E",
@@ -61,17 +61,17 @@ function ChartTooltip({
 }) {
   if (!active || !payload || payload.length === 0) return null;
   return (
-    <div className="rounded-sm border border-[#324743] bg-[#050B0D] px-3 py-2 shadow-lg">
+    <div className="rounded-sm border border-[#CBD1C7] bg-[#FBFBF8] px-3 py-2 shadow-lg">
       {label && (
-        <p className="mb-1 font-mono text-[11px] font-semibold text-[#F5F7F4]">
+        <p className="mb-1 font-mono text-[11px] font-semibold text-[#121A15]">
           {label}
         </p>
       )}
       {payload.map((entry, idx) => (
-        <p key={idx} className="font-mono text-xs text-[#A4B0AA]">
-          <span style={{ color: entry.color || "#9BEE50" }}>● </span>
+        <p key={idx} className="font-mono text-xs text-[#4B5751]">
+          <span style={{ color: entry.color || "#1F7A3D" }}>● </span>
           {entry.name}:{" "}
-          <span className="font-semibold text-[#F5F7F4]">
+          <span className="font-semibold text-[#121A15]">
             {entry.value}
             {suffix}
           </span>
@@ -102,18 +102,18 @@ export function InsightsDashboardClient() {
       <div
         role="note"
         aria-label="Illustrative Data Notice"
-        className="flex flex-col gap-3 rounded-sm border border-amber-400/35 bg-amber-400/10 p-4 sm:flex-row sm:items-center sm:justify-between"
+        className="flex flex-col gap-3 rounded-sm border border-amber-300 bg-amber-50 p-4 sm:flex-row sm:items-center sm:justify-between"
       >
         <div className="flex items-start gap-3">
           <AlertTriangle
-            className="mt-0.5 h-5 w-5 shrink-0 text-amber-300"
+            className="mt-0.5 h-5 w-5 shrink-0 text-amber-700"
             aria-hidden="true"
           />
           <div>
-            <p className="font-mono text-xs font-semibold tracking-wider text-amber-300 uppercase">
+            <p className="font-mono text-xs font-semibold tracking-wider text-amber-700 uppercase">
               Illustrative Demo Dataset — Not Measured Survey Findings
             </p>
-            <p className="mt-1 text-sm text-[#F5F7F4]/90">
+            <p className="mt-1 text-sm text-[#121A15]/90">
               All visualisations below use clearly labelled illustrative placeholder
               values to demonstrate TuxStats&apos; analytics architecture while the
               Bangladesh Linux User Survey and global cohorts are underway.
@@ -124,10 +124,10 @@ export function InsightsDashboardClient() {
       </div>
 
       {/* Filter Bar */}
-      <div className="flex flex-col gap-4 rounded-sm border border-[#243330] bg-[#0C1518] p-5 lg:flex-row lg:items-center lg:justify-between">
+      <div className="flex flex-col gap-4 rounded-sm border border-[#E4E7E0] bg-[#F3F4EF] p-5 lg:flex-row lg:items-center lg:justify-between">
         <div className="flex flex-wrap items-center gap-2">
-          <span className="inline-flex items-center gap-1.5 font-mono text-xs text-[#A4B0AA]">
-            <Filter className="h-3.5 w-3.5 text-[#9BEE50]" aria-hidden="true" />
+          <span className="inline-flex items-center gap-1.5 font-mono text-xs text-[#4B5751]">
+            <Filter className="h-3.5 w-3.5 text-[#1F7A3D]" aria-hidden="true" />
             REGION:
           </span>
           {GEO_OPTIONS.map((opt) => (
@@ -137,8 +137,8 @@ export function InsightsDashboardClient() {
               onClick={() => setGeoFilter(opt)}
               className={`rounded-sm border px-3 py-1.5 font-mono text-xs transition-colors ${
                 geoFilter === opt
-                  ? "border-[#9BEE50] bg-[#9BEE50]/15 text-[#9BEE50]"
-                  : "border-[#243330] bg-[#050B0D] text-[#A4B0AA] hover:text-[#F5F7F4]"
+                  ? "border-[#1F7A3D] bg-[#1F7A3D]/15 text-[#1F7A3D]"
+                  : "border-[#E4E7E0] bg-[#FBFBF8] text-[#4B5751] hover:text-[#121A15]"
               }`}
             >
               {opt}
@@ -147,7 +147,7 @@ export function InsightsDashboardClient() {
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
-          <span className="font-mono text-xs text-[#A4B0AA]">COHORT:</span>
+          <span className="font-mono text-xs text-[#4B5751]">COHORT:</span>
           {PERIOD_OPTIONS.map((opt) => (
             <button
               key={opt}
@@ -155,8 +155,8 @@ export function InsightsDashboardClient() {
               onClick={() => setPeriodFilter(opt)}
               className={`rounded-sm border px-3 py-1.5 font-mono text-xs transition-colors ${
                 periodFilter === opt
-                  ? "border-[#55C95A] bg-[#55C95A]/15 text-[#9BEE50]"
-                  : "border-[#243330] bg-[#050B0D] text-[#A4B0AA] hover:text-[#F5F7F4]"
+                  ? "border-[#3D8B50] bg-[#3D8B50]/15 text-[#1F7A3D]"
+                  : "border-[#E4E7E0] bg-[#FBFBF8] text-[#4B5751] hover:text-[#121A15]"
               }`}
             >
               {opt}
@@ -171,20 +171,20 @@ export function InsightsDashboardClient() {
           {Array.from({ length: 4 }).map((_, i) => (
             <div
               key={i}
-              className="h-80 animate-pulse rounded-sm border border-[#243330] bg-[#101C1F]"
+              className="h-80 animate-pulse rounded-sm border border-[#E4E7E0] bg-[#FFFFFF]"
             />
           ))}
         </div>
       ) : (
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
           {/* 1. Distribution Popularity */}
-          <figure className="rounded-sm border border-[#243330] bg-[#101C1F] p-6">
+          <figure className="rounded-sm border border-[#E4E7E0] bg-[#FFFFFF] p-6">
             <div className="flex items-start justify-between gap-2">
               <div>
-                <h2 className="font-heading text-lg font-semibold text-[#F5F7F4]">
+                <h2 className="font-heading text-lg font-semibold text-[#121A15]">
                   1. Distribution Popularity
                 </h2>
-                <figcaption className="mt-1 font-mono text-[11px] text-[#A4B0AA]">
+                <figcaption className="mt-1 font-mono text-[11px] text-[#4B5751]">
                   Illustrative share (%) • Filter: {geoFilter}
                 </figcaption>
               </div>
@@ -193,30 +193,30 @@ export function InsightsDashboardClient() {
             <div className="mt-6 h-64 w-full" aria-label="Bar chart of illustrative Linux distribution popularity">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart data={distroData} layout="vertical" margin={{ left: 16, right: 16 }}>
-                  <CartesianGrid strokeDasharray="3 3" stroke="#243330" horizontal={false} />
-                  <XAxis type="number" stroke="#6F7D77" fontSize={11} unit="%" />
+                  <CartesianGrid strokeDasharray="3 3" stroke="#E4E7E0" horizontal={false} />
+                  <XAxis type="number" stroke="#6E7872" fontSize={11} unit="%" />
                   <YAxis
                     type="category"
                     dataKey="name"
-                    stroke="#A4B0AA"
+                    stroke="#4B5751"
                     fontSize={11}
                     width={125}
                   />
                   <Tooltip content={<ChartTooltip />} />
-                  <Bar dataKey="value" name="Share" fill="#9BEE50" radius={[0, 2, 2, 0]} />
+                  <Bar dataKey="value" name="Share" fill="#1F7A3D" radius={[0, 2, 2, 0]} />
                 </BarChart>
               </ResponsiveContainer>
             </div>
           </figure>
 
           {/* 2. Desktop Environment Distribution */}
-          <figure className="rounded-sm border border-[#243330] bg-[#101C1F] p-6">
+          <figure className="rounded-sm border border-[#E4E7E0] bg-[#FFFFFF] p-6">
             <div className="flex items-start justify-between gap-2">
               <div>
-                <h2 className="font-heading text-lg font-semibold text-[#F5F7F4]">
+                <h2 className="font-heading text-lg font-semibold text-[#121A15]">
                   2. Desktop Environment Distribution
                 </h2>
-                <figcaption className="mt-1 font-mono text-[11px] text-[#A4B0AA]">
+                <figcaption className="mt-1 font-mono text-[11px] text-[#4B5751]">
                   Illustrative share (%) • Filter: {geoFilter}
                 </figcaption>
               </div>
@@ -240,20 +240,20 @@ export function InsightsDashboardClient() {
                     ))}
                   </Pie>
                   <Tooltip content={<ChartTooltip />} />
-                  <Legend wrapperStyle={{ fontSize: "11px", color: "#A4B0AA" }} />
+                  <Legend wrapperStyle={{ fontSize: "11px", color: "#4B5751" }} />
                 </PieChart>
               </ResponsiveContainer>
             </div>
           </figure>
 
           {/* 8. Linux Adoption Trends Over Time (Full Width) */}
-          <figure className="rounded-sm border border-[#243330] bg-[#101C1F] p-6 lg:col-span-2">
+          <figure className="rounded-sm border border-[#E4E7E0] bg-[#FFFFFF] p-6 lg:col-span-2">
             <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
               <div>
-                <h2 className="font-heading text-lg font-semibold text-[#F5F7F4]">
+                <h2 className="font-heading text-lg font-semibold text-[#121A15]">
                   3. Linux Adoption Trends Over Time
                 </h2>
-                <figcaption className="mt-1 font-mono text-[11px] text-[#A4B0AA]">
+                <figcaption className="mt-1 font-mono text-[11px] text-[#4B5751]">
                   Illustrative longitudinal trajectories (%) • Cohort: {periodFilter}
                 </figcaption>
               </div>
@@ -264,24 +264,24 @@ export function InsightsDashboardClient() {
                 <AreaChart data={trendData} margin={{ top: 10, right: 20, left: 0, bottom: 0 }}>
                   <defs>
                     <linearGradient id="gradGlobal" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="5%" stopColor="#9BEE50" stopOpacity={0.35} />
-                      <stop offset="95%" stopColor="#9BEE50" stopOpacity={0} />
+                      <stop offset="5%" stopColor="#1F7A3D" stopOpacity={0.35} />
+                      <stop offset="95%" stopColor="#1F7A3D" stopOpacity={0} />
                     </linearGradient>
                     <linearGradient id="gradBD" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="5%" stopColor="#55C95A" stopOpacity={0.3} />
-                      <stop offset="95%" stopColor="#55C95A" stopOpacity={0} />
+                      <stop offset="5%" stopColor="#3D8B50" stopOpacity={0.3} />
+                      <stop offset="95%" stopColor="#3D8B50" stopOpacity={0} />
                     </linearGradient>
                   </defs>
-                  <CartesianGrid strokeDasharray="3 3" stroke="#243330" />
-                  <XAxis dataKey="period" stroke="#A4B0AA" fontSize={11} />
-                  <YAxis stroke="#6F7D77" fontSize={11} unit="%" />
+                  <CartesianGrid strokeDasharray="3 3" stroke="#E4E7E0" />
+                  <XAxis dataKey="period" stroke="#4B5751" fontSize={11} />
+                  <YAxis stroke="#6E7872" fontSize={11} unit="%" />
                   <Tooltip content={<ChartTooltip />} />
                   <Legend wrapperStyle={{ fontSize: "12px" }} />
                   <Area
                     type="monotone"
                     dataKey="globalEstimate"
                     name="Global Desktop Estimate (Demo)"
-                    stroke="#9BEE50"
+                    stroke="#1F7A3D"
                     fill="url(#gradGlobal)"
                     strokeWidth={2}
                   />
@@ -289,7 +289,7 @@ export function InsightsDashboardClient() {
                     type="monotone"
                     dataKey="bangladeshCohort"
                     name="Bangladesh Cohort Index (Demo)"
-                    stroke="#55C95A"
+                    stroke="#3D8B50"
                     fill="url(#gradBD)"
                     strokeWidth={2}
                   />
@@ -299,13 +299,13 @@ export function InsightsDashboardClient() {
           </figure>
 
           {/* 4. Linux Usage by Region */}
-          <figure className="rounded-sm border border-[#243330] bg-[#101C1F] p-6">
+          <figure className="rounded-sm border border-[#E4E7E0] bg-[#FFFFFF] p-6">
             <div className="flex items-start justify-between gap-2">
               <div>
-                <h2 className="font-heading text-lg font-semibold text-[#F5F7F4]">
+                <h2 className="font-heading text-lg font-semibold text-[#121A15]">
                   4. Linux Usage by Region
                 </h2>
-                <figcaption className="mt-1 font-mono text-[11px] text-[#A4B0AA]">
+                <figcaption className="mt-1 font-mono text-[11px] text-[#4B5751]">
                   Illustrative geographic distribution (%)
                 </figcaption>
               </div>
@@ -314,24 +314,24 @@ export function InsightsDashboardClient() {
             <div className="mt-6 h-60 w-full" aria-label="Bar chart of illustrative regional Linux usage">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart data={REGIONAL_USAGE_DEMO}>
-                  <CartesianGrid strokeDasharray="3 3" stroke="#243330" vertical={false} />
-                  <XAxis dataKey="name" stroke="#A4B0AA" fontSize={11} />
-                  <YAxis stroke="#6F7D77" fontSize={11} unit="%" />
+                  <CartesianGrid strokeDasharray="3 3" stroke="#E4E7E0" vertical={false} />
+                  <XAxis dataKey="name" stroke="#4B5751" fontSize={11} />
+                  <YAxis stroke="#6E7872" fontSize={11} unit="%" />
                   <Tooltip content={<ChartTooltip />} />
-                  <Bar dataKey="value" name="Regional Share" fill="#55C95A" radius={[2, 2, 0, 0]} />
+                  <Bar dataKey="value" name="Regional Share" fill="#3D8B50" radius={[2, 2, 0, 0]} />
                 </BarChart>
               </ResponsiveContainer>
             </div>
           </figure>
 
           {/* 5. Hardware Architecture */}
-          <figure className="rounded-sm border border-[#243330] bg-[#101C1F] p-6">
+          <figure className="rounded-sm border border-[#E4E7E0] bg-[#FFFFFF] p-6">
             <div className="flex items-start justify-between gap-2">
               <div>
-                <h2 className="font-heading text-lg font-semibold text-[#F5F7F4]">
+                <h2 className="font-heading text-lg font-semibold text-[#121A15]">
                   5. Hardware Architecture
                 </h2>
-                <figcaption className="mt-1 font-mono text-[11px] text-[#A4B0AA]">
+                <figcaption className="mt-1 font-mono text-[11px] text-[#4B5751]">
                   Illustrative CPU architecture breakdown (%)
                 </figcaption>
               </div>
@@ -340,9 +340,9 @@ export function InsightsDashboardClient() {
             <div className="mt-6 h-60 w-full" aria-label="Bar chart of illustrative hardware architecture breakdown">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart data={HARDWARE_ARCHITECTURE_DEMO} layout="vertical" margin={{ left: 24, right: 16 }}>
-                  <CartesianGrid strokeDasharray="3 3" stroke="#243330" horizontal={false} />
-                  <XAxis type="number" stroke="#6F7D77" fontSize={11} unit="%" />
-                  <YAxis type="category" dataKey="name" stroke="#A4B0AA" fontSize={11} width={145} />
+                  <CartesianGrid strokeDasharray="3 3" stroke="#E4E7E0" horizontal={false} />
+                  <XAxis type="number" stroke="#6E7872" fontSize={11} unit="%" />
+                  <YAxis type="category" dataKey="name" stroke="#4B5751" fontSize={11} width={145} />
                   <Tooltip content={<ChartTooltip />} />
                   <Bar dataKey="value" name="Share" fill="#3BA573" radius={[0, 2, 2, 0]} />
                 </BarChart>
@@ -351,13 +351,13 @@ export function InsightsDashboardClient() {
           </figure>
 
           {/* 6. Primary Use Cases */}
-          <figure className="rounded-sm border border-[#243330] bg-[#101C1F] p-6">
+          <figure className="rounded-sm border border-[#E4E7E0] bg-[#FFFFFF] p-6">
             <div className="flex items-start justify-between gap-2">
               <div>
-                <h2 className="font-heading text-lg font-semibold text-[#F5F7F4]">
+                <h2 className="font-heading text-lg font-semibold text-[#121A15]">
                   6. Primary Use Cases
                 </h2>
-                <figcaption className="mt-1 font-mono text-[11px] text-[#A4B0AA]">
+                <figcaption className="mt-1 font-mono text-[11px] text-[#4B5751]">
                   Illustrative primary workload distribution (%)
                 </figcaption>
               </div>
@@ -366,24 +366,24 @@ export function InsightsDashboardClient() {
             <div className="mt-6 h-60 w-full" aria-label="Bar chart of illustrative primary Linux use cases">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart data={PRIMARY_USE_CASES_DEMO} layout="vertical" margin={{ left: 24, right: 16 }}>
-                  <CartesianGrid strokeDasharray="3 3" stroke="#243330" horizontal={false} />
-                  <XAxis type="number" stroke="#6F7D77" fontSize={11} unit="%" />
-                  <YAxis type="category" dataKey="name" stroke="#A4B0AA" fontSize={11} width={145} />
+                  <CartesianGrid strokeDasharray="3 3" stroke="#E4E7E0" horizontal={false} />
+                  <XAxis type="number" stroke="#6E7872" fontSize={11} unit="%" />
+                  <YAxis type="category" dataKey="name" stroke="#4B5751" fontSize={11} width={145} />
                   <Tooltip content={<ChartTooltip />} />
-                  <Bar dataKey="value" name="Respondents" fill="#9BEE50" radius={[0, 2, 2, 0]} />
+                  <Bar dataKey="value" name="Respondents" fill="#1F7A3D" radius={[0, 2, 2, 0]} />
                 </BarChart>
               </ResponsiveContainer>
             </div>
           </figure>
 
           {/* 7. User Experience Levels */}
-          <figure className="rounded-sm border border-[#243330] bg-[#101C1F] p-6">
+          <figure className="rounded-sm border border-[#E4E7E0] bg-[#FFFFFF] p-6">
             <div className="flex items-start justify-between gap-2">
               <div>
-                <h2 className="font-heading text-lg font-semibold text-[#F5F7F4]">
+                <h2 className="font-heading text-lg font-semibold text-[#121A15]">
                   7. User Experience Levels
                 </h2>
-                <figcaption className="mt-1 font-mono text-[11px] text-[#A4B0AA]">
+                <figcaption className="mt-1 font-mono text-[11px] text-[#4B5751]">
                   Illustrative tenure using Linux (%)
                 </figcaption>
               </div>
@@ -392,24 +392,24 @@ export function InsightsDashboardClient() {
             <div className="mt-6 h-60 w-full" aria-label="Bar chart of illustrative user experience levels">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart data={EXPERIENCE_LEVELS_DEMO}>
-                  <CartesianGrid strokeDasharray="3 3" stroke="#243330" vertical={false} />
-                  <XAxis dataKey="name" stroke="#A4B0AA" fontSize={11} />
-                  <YAxis stroke="#6F7D77" fontSize={11} unit="%" />
+                  <CartesianGrid strokeDasharray="3 3" stroke="#E4E7E0" vertical={false} />
+                  <XAxis dataKey="name" stroke="#4B5751" fontSize={11} />
+                  <YAxis stroke="#6E7872" fontSize={11} unit="%" />
                   <Tooltip content={<ChartTooltip />} />
-                  <Bar dataKey="value" name="Tenure Share" fill="#55C95A" radius={[2, 2, 0, 0]} />
+                  <Bar dataKey="value" name="Tenure Share" fill="#3D8B50" radius={[2, 2, 0, 0]} />
                 </BarChart>
               </ResponsiveContainer>
             </div>
           </figure>
 
           {/* 8. Programming Language Preferences */}
-          <figure className="rounded-sm border border-[#243330] bg-[#101C1F] p-6 lg:col-span-2">
+          <figure className="rounded-sm border border-[#E4E7E0] bg-[#FFFFFF] p-6 lg:col-span-2">
             <div className="flex items-start justify-between gap-2">
               <div>
-                <h2 className="font-heading text-lg font-semibold text-[#F5F7F4]">
+                <h2 className="font-heading text-lg font-semibold text-[#121A15]">
                   8. Programming Language Preferences
                 </h2>
-                <figcaption className="mt-1 font-mono text-[11px] text-[#A4B0AA]">
+                <figcaption className="mt-1 font-mono text-[11px] text-[#4B5751]">
                   Illustrative multi-select language usage among Linux developers (%)
                 </figcaption>
               </div>
@@ -418,11 +418,11 @@ export function InsightsDashboardClient() {
             <div className="mt-6 h-64 w-full" aria-label="Bar chart of illustrative programming language preferences">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart data={PROGRAMMING_LANGUAGES_DEMO}>
-                  <CartesianGrid strokeDasharray="3 3" stroke="#243330" vertical={false} />
-                  <XAxis dataKey="name" stroke="#A4B0AA" fontSize={12} />
-                  <YAxis stroke="#6F7D77" fontSize={11} unit="%" />
+                  <CartesianGrid strokeDasharray="3 3" stroke="#E4E7E0" vertical={false} />
+                  <XAxis dataKey="name" stroke="#4B5751" fontSize={12} />
+                  <YAxis stroke="#6E7872" fontSize={11} unit="%" />
                   <Tooltip content={<ChartTooltip />} />
-                  <Bar dataKey="value" name="Usage Rate" fill="#9BEE50" radius={[2, 2, 0, 0]} />
+                  <Bar dataKey="value" name="Usage Rate" fill="#1F7A3D" radius={[2, 2, 0, 0]} />
                 </BarChart>
               </ResponsiveContainer>
             </div>
@@ -431,15 +431,15 @@ export function InsightsDashboardClient() {
       )}
 
       {/* Attribution & Dataset Info */}
-      <footer className="grid grid-cols-1 gap-6 rounded-sm border border-[#243330] bg-[#0C1518] p-6 md:grid-cols-2">
+      <footer className="grid grid-cols-1 gap-6 rounded-sm border border-[#E4E7E0] bg-[#F3F4EF] p-6 md:grid-cols-2">
         <div className="flex items-start gap-3">
-          <Database className="mt-0.5 h-5 w-5 shrink-0 text-[#9BEE50]" aria-hidden="true" />
+          <Database className="mt-0.5 h-5 w-5 shrink-0 text-[#1F7A3D]" aria-hidden="true" />
           <div>
-            <h3 className="font-heading text-sm font-semibold text-[#F5F7F4]">
+            <h3 className="font-heading text-sm font-semibold text-[#121A15]">
               Dataset Attribution &amp; Versioning
             </h3>
-            <p className="mt-1 text-xs leading-relaxed text-[#A4B0AA]">
-              Schema: <code className="font-mono text-[#9BEE50]">tuxstats-insights-demo-v1.0</code>.
+            <p className="mt-1 text-xs leading-relaxed text-[#4B5751]">
+              Schema: <code className="font-mono text-[#1F7A3D]">tuxstats-insights-demo-v1.0</code>.
               Once the Bangladesh Linux User Survey and partner datasets are
               completed, verified CSV/JSON datasets will replace these illustrative
               placeholders with full citation metadata.
@@ -447,12 +447,12 @@ export function InsightsDashboardClient() {
           </div>
         </div>
         <div className="flex items-start gap-3">
-          <Info className="mt-0.5 h-5 w-5 shrink-0 text-[#55C95A]" aria-hidden="true" />
+          <Info className="mt-0.5 h-5 w-5 shrink-0 text-[#3D8B50]" aria-hidden="true" />
           <div>
-            <h3 className="font-heading text-sm font-semibold text-[#F5F7F4]">
+            <h3 className="font-heading text-sm font-semibold text-[#121A15]">
               Research Integrity Guarantee
             </h3>
-            <p className="mt-1 text-xs leading-relaxed text-[#A4B0AA]">
+            <p className="mt-1 text-xs leading-relaxed text-[#4B5751]">
               TuxStats separates measured statistics from estimates and illustrative
               prototypes. Every published chart will link directly to sample size,
               collection period, and limitations.

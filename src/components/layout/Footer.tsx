@@ -1,7 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { LogoMark } from "@/components/ui/LogoMark";
-import { ArrowUpRight, Globe2, ShieldCheck } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
 const FOOTER_LINKS = {
   research: [
@@ -20,7 +20,7 @@ const FOOTER_LINKS = {
 
 export function Footer() {
   return (
-    <footer className="border-t border-[#243330] bg-[#050B0D]">
+    <footer className="border-t border-[#E4E7E0] bg-[#FBFBF8]">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
           {/* Brand Column */}
@@ -28,34 +28,22 @@ export function Footer() {
             <Link href="/" className="inline-flex items-center gap-3">
               <LogoMark size={34} />
               <div>
-                <p className="font-heading text-lg font-semibold text-[#F5F7F4]">
+                <p className="font-heading text-lg font-semibold text-[#121A15]">
                   TuxStats
                 </p>
-                <p className="font-mono text-[11px] tracking-wider text-[#9BEE50] uppercase">
-                  Bangladesh • Global Community
+                <p className="font-mono text-[11px] tracking-wider text-[#1F7A3D] uppercase">
+                  Linux &amp; OSS research
                 </p>
               </div>
             </Link>
-            <p className="mt-4 max-w-sm text-sm leading-relaxed text-[#A4B0AA]">
-              An independent Linux and open-source research initiative founded in
-              Bangladesh, dedicated to collecting, analysing, and sharing transparent
-              ecosystem data.
+            <p className="mt-4 max-w-sm text-sm leading-relaxed text-[#4B5751]">
+              Independent Linux research, based in Bangladesh.
             </p>
-            <div className="mt-5 flex flex-wrap items-center gap-4 text-xs text-[#A4B0AA]">
-              <span className="inline-flex items-center gap-1.5 font-mono">
-                <Globe2 className="h-3.5 w-3.5 text-[#55C95A]" aria-hidden="true" />
-                Independent &amp; Open Research
-              </span>
-              <span className="inline-flex items-center gap-1.5 font-mono">
-                <ShieldCheck className="h-3.5 w-3.5 text-[#55C95A]" aria-hidden="true" />
-                Privacy-First Methodology
-              </span>
-            </div>
           </div>
 
           {/* Research Links */}
           <div className="md:col-span-3">
-            <h3 className="font-mono text-xs font-semibold tracking-wider text-[#F5F7F4] uppercase">
+            <h3 className="font-mono text-xs font-semibold tracking-wider text-[#121A15] uppercase">
               Research &amp; Data
             </h3>
             <ul className="mt-4 space-y-2.5">
@@ -63,7 +51,7 @@ export function Footer() {
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-sm text-[#A4B0AA] transition-colors hover:text-[#9BEE50]"
+                    className="text-sm text-[#4B5751] transition-colors hover:text-[#1F7A3D]"
                   >
                     {link.label}
                   </Link>
@@ -74,7 +62,7 @@ export function Footer() {
 
           {/* Initiative Links */}
           <div className="md:col-span-2">
-            <h3 className="font-mono text-xs font-semibold tracking-wider text-[#F5F7F4] uppercase">
+            <h3 className="font-mono text-xs font-semibold tracking-wider text-[#121A15] uppercase">
               Initiative
             </h3>
             <ul className="mt-4 space-y-2.5">
@@ -82,7 +70,7 @@ export function Footer() {
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-sm text-[#A4B0AA] transition-colors hover:text-[#9BEE50]"
+                    className="text-sm text-[#4B5751] transition-colors hover:text-[#1F7A3D]"
                   >
                     {link.label}
                   </Link>
@@ -93,45 +81,36 @@ export function Footer() {
 
           {/* Contact & Channels */}
           <div className="md:col-span-2">
-            <h3 className="font-mono text-xs font-semibold tracking-wider text-[#F5F7F4] uppercase">
+            <h3 className="font-mono text-xs font-semibold tracking-wider text-[#121A15] uppercase">
               Connect
             </h3>
-            <ul className="mt-4 space-y-2.5 text-sm text-[#A4B0AA]">
+            <ul className="mt-4 space-y-2.5 text-sm text-[#4B5751]">
               <li>
                 <Link
                   href="/collaborate#contact"
-                  className="inline-flex items-center gap-1 transition-colors hover:text-[#9BEE50]"
+                  className="inline-flex items-center gap-1 transition-colors hover:text-[#1F7A3D]"
                 >
                   Contact Form
                   <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
                 </Link>
-              </li>
-              <li>
-                <span className="block font-mono text-xs text-[#6F7D77]">
-                  GitHub &amp; Public Repos:
-                </span>
-                <span className="text-xs text-[#A4B0AA]">
-                  Publishing soon via Collaborations
-                </span>
               </li>
             </ul>
           </div>
         </div>
 
         {/* Bottom Bar */}
-        <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-[#243330] pt-8 text-xs text-[#6F7D77] sm:flex-row sm:items-center">
+        <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-[#E4E7E0] pt-8 text-xs text-[#6E7872] sm:flex-row sm:items-center">
           <p>
-            © 2026 TuxStats Research Initiative. Open-source
-            research &amp; community-driven documentation.
+            © 2026 TuxStats
           </p>
           <div className="flex items-center gap-6">
-            <Link href="/privacy" className="hover:text-[#A4B0AA]">
+            <Link href="/privacy" className="hover:text-[#4B5751]">
               Privacy Policy
             </Link>
-            <Link href="/about" className="hover:text-[#A4B0AA]">
+            <Link href="/about" className="hover:text-[#4B5751]">
               Research Principles
             </Link>
-            <Link href="/collaborate" className="hover:text-[#A4B0AA]">
+            <Link href="/collaborate" className="hover:text-[#4B5751]">
               Partner With Us
             </Link>
           </div>

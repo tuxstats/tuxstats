@@ -11,14 +11,14 @@ export const metadata: Metadata = {
 export default function InsightsPage() {
   return (
     <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
-      <header className="border-b border-[#243330] pb-8">
-        <p className="font-mono text-xs tracking-widest text-[#9BEE50] uppercase">
+      <header className="border-b border-[#E4E7E0] pb-8">
+        <p className="font-mono text-xs tracking-widest text-[#1F7A3D] uppercase">
           Interactive Analytics Platform
         </p>
-        <h1 className="mt-3 font-heading text-4xl font-bold tracking-tight text-[#F5F7F4] sm:text-5xl">
+        <h1 className="mt-3 font-heading text-4xl font-bold tracking-tight text-[#121A15] sm:text-5xl">
           Linux Ecosystem Insights
         </h1>
-        <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#A4B0AA]">
+        <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#4B5751]">
           Explore interactive visualisations of Linux distribution popularity,
           desktop environments, hardware architectures, and developer workflows.
         </p>

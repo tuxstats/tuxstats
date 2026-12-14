@@ -87,10 +87,10 @@ export default function RootLayout({
       lang="en"
       className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
-      <body className="flex min-h-full flex-col bg-[#050B0D] text-[#F5F7F4]">
+      <body className="flex min-h-full flex-col bg-[#FBFBF8] text-[#121A15]">
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-sm focus:bg-[#9BEE50] focus:px-4 focus:py-2 focus:font-mono focus:text-xs focus:font-semibold focus:text-[#050B0D]"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-sm focus:bg-[#1F7A3D] focus:px-4 focus:py-2 focus:font-mono focus:text-xs focus:font-semibold focus:text-[#FBFBF8]"
         >
           Skip to main content
         </a>

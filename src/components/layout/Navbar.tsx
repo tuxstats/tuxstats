@@ -30,7 +30,7 @@ export function Navbar() {
   }, [mobileOpen]);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-[#243330] bg-[#050B0D]/90 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-[#E4E7E0] bg-[#FBFBF8]/80 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         {/* Brand */}
         <Link
@@ -40,10 +40,10 @@ export function Navbar() {
         >
           <LogoMark size={32} className="transition-transform duration-300 group-hover:scale-105" />
           <div className="flex flex-col">
-            <span className="font-heading text-base font-semibold tracking-tight text-[#F5F7F4]">
+            <span className="font-heading text-base font-semibold tracking-tight text-[#121A15]">
               TuxStats
             </span>
-            <span className="font-mono text-[10px] tracking-wider text-[#A4B0AA] uppercase">
+            <span className="font-mono text-[10px] tracking-wider text-[#4B5751] uppercase">
               Linux &amp; OSS Research
             </span>
           </div>
@@ -60,8 +60,8 @@ export function Navbar() {
                 href={item.href}
                 className={`rounded-sm px-3.5 py-2 text-sm font-medium transition-colors ${
                   isActive
-                    ? "bg-[#101C1F] text-[#9BEE50]"
-                    : "text-[#A4B0AA] hover:bg-[#0C1518] hover:text-[#F5F7F4]"
+                    ? "bg-[#FFFFFF] text-[#1F7A3D]"
+                    : "text-[#4B5751] hover:bg-[#F3F4EF] hover:text-[#121A15]"
                 }`}
                 aria-current={isActive ? "page" : undefined}
               >
@@ -75,7 +75,7 @@ export function Navbar() {
         <div className="hidden items-center gap-3 md:flex">
           <Link
             href="/community"
-            className="inline-flex items-center gap-1.5 rounded-sm border border-[#9BEE50]/40 bg-[#9BEE50] px-4 py-2 text-sm font-semibold text-[#050B0D] transition-colors hover:bg-[#a9f368]"
+            className="inline-flex items-center gap-1.5 rounded-sm border border-[#1F7A3D]/40 bg-[#1F7A3D] px-4 py-2 text-sm font-semibold text-[#FBFBF8] transition-colors hover:bg-[#17562D]"
           >
             Join Our Community
             <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
@@ -86,7 +86,7 @@ export function Navbar() {
         <button
           type="button"
           onClick={() => setMobileOpen((prev) => !prev)}
-          className="inline-flex items-center justify-center rounded-sm border border-[#243330] bg-[#0C1518] p-2 text-[#F5F7F4] transition-colors hover:border-[#9BEE50]/50 md:hidden"
+          className="inline-flex items-center justify-center rounded-sm border border-[#E4E7E0] bg-[#F3F4EF] p-2 text-[#121A15] transition-colors hover:border-[#1F7A3D]/50 md:hidden"
           aria-expanded={mobileOpen}
           aria-controls="mobile-navigation"
           aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
@@ -103,7 +103,7 @@ export function Navbar() {
       {mobileOpen && (
         <div
           id="mobile-navigation"
-          className="border-t border-[#243330] bg-[#050B0D] px-4 py-6 md:hidden"
+          className="border-t border-[#E4E7E0] bg-[#FBFBF8] px-4 py-6 md:hidden"
         >
           <nav aria-label="Mobile Navigation" className="flex flex-col space-y-1">
             {NAV_ITEMS.map((item) => {
@@ -116,8 +116,8 @@ export function Navbar() {
                   onClick={() => setMobileOpen(false)}
                   className={`rounded-sm px-3 py-3 text-base font-medium transition-colors ${
                     isActive
-                      ? "bg-[#101C1F] text-[#9BEE50]"
-                      : "text-[#A4B0AA] hover:bg-[#0C1518] hover:text-[#F5F7F4]"
+                      ? "bg-[#FFFFFF] text-[#1F7A3D]"
+                      : "text-[#4B5751] hover:bg-[#F3F4EF] hover:text-[#121A15]"
                   }`}
                   aria-current={isActive ? "page" : undefined}
                 >
@@ -129,7 +129,7 @@ export function Navbar() {
               <Link
                 href="/community"
                 onClick={() => setMobileOpen(false)}
-                className="flex w-full items-center justify-center gap-2 rounded-sm bg-[#9BEE50] px-4 py-3 text-sm font-semibold text-[#050B0D] transition-colors hover:bg-[#a9f368]"
+                className="flex w-full items-center justify-center gap-2 rounded-sm bg-[#1F7A3D] px-4 py-3 text-sm font-semibold text-[#FBFBF8] transition-colors hover:bg-[#17562D]"
               >
                 Join Our Community
                 <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
