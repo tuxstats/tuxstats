@@ -10,18 +10,23 @@ export const metadata: Metadata = {
 
 export default function ResearchPage() {
   return (
-    <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
-      <header className="border-b border-[#E4E7E0] pb-8">
-        <p className="font-mono text-xs tracking-widest text-[#1F7A3D] uppercase">
-          TuxStats Research Library
+    <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <header className="border-b border-[#E4E7E0] pb-10">
+        <p className="animate-rise font-mono text-xs tracking-wider text-[#1F7A3D] uppercase">
+          Research
         </p>
-        <h1 className="mt-3 font-heading text-4xl font-bold tracking-tight text-[#121A15] sm:text-5xl">
-          Publications &amp; Study Protocols
+        <h1
+          className="animate-rise mt-3 font-heading text-4xl font-bold tracking-tight text-[#121A15] sm:text-5xl"
+          style={{ animationDelay: "70ms" }}
+        >
+          Studies &amp; draft protocols
         </h1>
-        <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#4B5751]">
-          Open-methodology studies, survey protocols, and illustrative ecosystem
-          taxonomies. Active studies are clearly distinguished from sample
-          frameworks.
+        <p
+          className="animate-rise mt-4 max-w-2xl text-lg leading-relaxed text-[#4B5751]"
+          style={{ animationDelay: "140ms" }}
+        >
+          Open-methodology studies, survey protocols, and sample ecosystem
+          frameworks. Active studies are clearly marked apart from sample drafts.
         </p>
       </header>
 

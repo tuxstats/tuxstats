@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import React from "react";
 import { CollaborateForm } from "@/components/collaborate/CollaborateForm";
+import { FadeIn } from "@/components/ui/MotionPrimitives";
 
 export const metadata: Metadata = {
   title: "Collaborate",
@@ -20,72 +21,78 @@ const TARGET_AUDIENCES = [
 
 const OPPORTUNITIES = [
   {
-    title: "Joint Research & Academic Publications",
-    desc: "Co-design survey instruments, share anonymised datasets, and co-author empirical papers on Linux adoption.",
+    title: "Joint research & publications",
+    desc: "Co-design survey instruments, share anonymised datasets, and co-author empirical studies on Linux adoption.",
   },
   {
-    title: "Survey Distribution",
+    title: "Survey distribution",
     desc: "Help reach students, engineers, and sysadmins across Bangladesh and international Linux communities.",
   },
   {
-    title: "Data Analysis & Peer Review",
+    title: "Data analysis & peer review",
     desc: "Contribute statistical review, reproducible cleaning pipelines, and methodology critiques.",
   },
   {
-    title: "Community Events & Educational Programmes",
+    title: "Community events & workshops",
     desc: "Co-host install fests, open-source contribution clinics, and Linux literacy workshops.",
   },
   {
-    title: "Infrastructure & Transparent Sponsorship",
-    desc: "Support survey hosting, bilingual translation, and open dataset archiving without compromising editorial independence.",
+    title: "Infrastructure & transparent support",
+    desc: "Support survey hosting, Bangla/English translation, and open dataset archiving without affecting editorial independence.",
   },
 ];
 
 export default function CollaboratePage() {
   return (
-    <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+    <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
       <header className="border-b border-[#E4E7E0] pb-10">
-        <p className="font-mono text-xs tracking-widest text-[#1F7A3D] uppercase">
-          Institutional &amp; Research Partnerships
+        <p className="animate-rise font-mono text-xs tracking-wider text-[#1F7A3D] uppercase">
+          Collaborate
         </p>
-        <h1 className="mt-3 font-heading text-4xl font-bold tracking-tight text-[#121A15] sm:text-5xl">
-          Collaborate With TuxStats
+        <h1
+          className="animate-rise mt-3 font-heading text-4xl font-bold tracking-tight text-[#121A15] sm:text-5xl"
+          style={{ animationDelay: "70ms" }}
+        >
+          Let&apos;s work together
         </h1>
-        <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#4B5751]">
-          We work with universities, Linux user groups, open-source foundations,
-          and independent researchers to build credible, open ecosystem data.
+        <p
+          className="animate-rise mt-4 max-w-2xl text-lg leading-relaxed text-[#4B5751]"
+          style={{ animationDelay: "140ms" }}
+        >
+          We partner with universities, Linux user groups, open-source
+          foundations, and independent researchers to build credible, open
+          ecosystem data.
         </p>
       </header>
 
       <div className="mt-12 grid grid-cols-1 gap-12 lg:grid-cols-12">
         {/* Left: Opportunities & Audiences */}
         <div className="space-y-10 lg:col-span-5">
-          <section>
+          <FadeIn>
             <h2 className="font-heading text-xl font-semibold text-[#121A15]">
-              Who We Collaborate With
+              Who we work with
             </h2>
-            <ul className="mt-4 space-y-2">
+            <ul className="mt-4 flex flex-wrap gap-2">
               {TARGET_AUDIENCES.map((item) => (
                 <li
                   key={item}
-                  className="flex items-center gap-2.5 rounded-sm border border-[#E4E7E0] bg-[#F3F4EF] px-3.5 py-2.5 text-sm text-[#4B5751]"
+                  className="rounded-full border border-[#E4E7E0] bg-white px-3.5 py-1.5 text-xs font-medium text-[#4B5751]"
                 >
-                  <span className="h-1.5 w-1.5 rounded-full bg-[#1F7A3D]" aria-hidden="true" />
                   {item}
                 </li>
               ))}
             </ul>
-          </section>
+          </FadeIn>
 
-          <section>
+          <FadeIn delay={0.08}>
             <h2 className="font-heading text-xl font-semibold text-[#121A15]">
-              Collaboration Opportunities
+              Ways to collaborate
             </h2>
-            <div className="mt-4 space-y-4">
+            <div className="mt-4 space-y-5">
               {OPPORTUNITIES.map((op) => (
                 <div
                   key={op.title}
-                  className="border-l-2 border-[#3D8B50]/60 pl-4"
+                  className="border-l-2 border-[#F2B33D] pl-4"
                 >
                   <h3 className="font-heading text-sm font-semibold text-[#121A15]">
                     {op.title}
@@ -96,16 +103,18 @@ export default function CollaboratePage() {
                 </div>
               ))}
             </div>
-          </section>
+          </FadeIn>
         </div>
 
         {/* Right: Contact Form */}
-        <div id="contact" className="lg:col-span-7">
-          <h2 className="mb-4 font-heading text-2xl font-semibold text-[#121A15]">
-            Start a Conversation
-          </h2>
-          <CollaborateForm />
-        </div>
+        <FadeIn delay={0.1} className="lg:col-span-7">
+          <div id="contact" className="scroll-mt-24">
+            <h2 className="mb-4 font-heading text-2xl font-semibold text-[#121A15]">
+              Start a conversation
+            </h2>
+            <CollaborateForm />
+          </div>
+        </FadeIn>
       </div>
     </div>
   );

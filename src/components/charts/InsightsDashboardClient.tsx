@@ -102,21 +102,21 @@ export function InsightsDashboardClient() {
       <div
         role="note"
         aria-label="Illustrative Data Notice"
-        className="flex flex-col gap-3 rounded-sm border border-amber-300 bg-amber-50 p-4 sm:flex-row sm:items-center sm:justify-between"
+        className="flex flex-col gap-3 rounded-xl border border-[#F2B33D]/50 bg-[#FFF8EA] p-5 sm:flex-row sm:items-center sm:justify-between"
       >
         <div className="flex items-start gap-3">
           <AlertTriangle
-            className="mt-0.5 h-5 w-5 shrink-0 text-amber-700"
+            className="mt-0.5 h-5 w-5 shrink-0 text-[#8A5A00]"
             aria-hidden="true"
           />
           <div>
-            <p className="font-mono text-xs font-semibold tracking-wider text-amber-700 uppercase">
-              Illustrative Demo Dataset — Not Measured Survey Findings
+            <p className="font-mono text-xs font-semibold tracking-wider text-[#8A5A00] uppercase">
+              Sample Demo Data — Not Measured Survey Findings
             </p>
-            <p className="mt-1 text-sm text-[#121A15]/90">
-              All visualisations below use clearly labelled illustrative placeholder
-              values to demonstrate TuxStats&apos; analytics architecture while the
-              Bangladesh Linux User Survey and global cohorts are underway.
+            <p className="mt-1 text-sm text-[#4B5751]">
+              These charts use clearly labelled sample values to preview our
+              analytics layout while the Bangladesh Linux Survey and global
+              cohorts are underway.
             </p>
           </div>
         </div>
@@ -124,7 +124,7 @@ export function InsightsDashboardClient() {
       </div>
 
       {/* Filter Bar */}
-      <div className="flex flex-col gap-4 rounded-sm border border-[#E4E7E0] bg-[#F3F4EF] p-5 lg:flex-row lg:items-center lg:justify-between">
+      <div className="flex flex-col gap-4 rounded-xl border border-[#E4E7E0] bg-white p-5 lg:flex-row lg:items-center lg:justify-between">
         <div className="flex flex-wrap items-center gap-2">
           <span className="inline-flex items-center gap-1.5 font-mono text-xs text-[#4B5751]">
             <Filter className="h-3.5 w-3.5 text-[#1F7A3D]" aria-hidden="true" />

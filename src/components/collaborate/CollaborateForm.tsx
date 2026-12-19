@@ -62,7 +62,7 @@ export function CollaborateForm() {
     return (
       <div
         role="status"
-        className="rounded-sm border border-[#3D8B50]/50 bg-[#3D8B50]/10 p-8"
+        className="rounded-xl border border-[#1F7A3D]/35 bg-[#FFF8EA] p-8"
       >
         <div className="flex items-start gap-3">
           <CheckCircle2 className="mt-0.5 h-6 w-6 shrink-0 text-[#1F7A3D]" aria-hidden="true" />
@@ -97,7 +97,7 @@ export function CollaborateForm() {
     <form
       onSubmit={handleSubmit}
       noValidate
-      className="space-y-5 rounded-sm border border-[#E4E7E0] bg-[#FFFFFF] p-6 sm:p-8"
+      className="space-y-5 rounded-xl border border-[#E4E7E0] bg-white p-6 shadow-sm sm:p-8"
     >
       {status === "error" && Object.keys(errors).length > 0 && (
         <div

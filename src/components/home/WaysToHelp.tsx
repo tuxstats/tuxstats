@@ -1,34 +1,34 @@
 import React from "react";
 import Link from "next/link";
-import { ArrowRight, ClipboardList, GraduationCap, SearchCheck, Wrench } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { FadeIn } from "@/components/ui/MotionPrimitives";
 
 const WAYS = [
   {
-    icon: ClipboardList,
+    step: "01",
     title: "Take the survey",
-    body: "Answer when it opens, in Bangla or English. Every response counts.",
+    body: "Answer when it opens, in Bangla or English. Every response helps build an honest baseline.",
     href: "#survey",
     cta: "See what's coming",
   },
   {
-    icon: GraduationCap,
+    step: "02",
     title: "Bring it to your campus",
-    body: "Run a survey drive or a Linux workshop with your club.",
+    body: "Run a survey drive or an introductory Linux workshop with your university club.",
     href: "/collaborate",
     cta: "Talk to us",
   },
   {
-    icon: SearchCheck,
+    step: "03",
     title: "Review our methods",
-    body: "The protocol is still a draft. Tell us what we're missing.",
+    body: "The protocol is still a draft. Tell us what questions or edge cases we're missing.",
     href: "/research/bangladesh-linux-user-survey",
     cta: "Read the protocol",
   },
   {
-    icon: Wrench,
+    step: "04",
     title: "Build the tooling",
-    body: "Help with the website, data pipelines and charts.",
+    body: "Contribute to the website, anonymisation scripts, and open data pipelines.",
     href: "/community",
     cta: "Join the community",
   },
@@ -36,15 +36,21 @@ const WAYS = [
 
 export function WaysToHelp() {
   return (
-    <section aria-labelledby="ways-heading" className="border-t border-[#E4E7E0] py-20 sm:py-24">
+    <section
+      aria-labelledby="ways-heading"
+      className="border-t border-[#E4E7E0] bg-[#FBFBF8] py-20 sm:py-24"
+    >
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
         <div className="lg:col-span-5">
-          <h2 id="ways-heading" className="font-heading text-3xl font-semibold tracking-tight text-[#121A15] sm:text-4xl">
+          <h2
+            id="ways-heading"
+            className="font-heading text-3xl font-semibold tracking-tight text-[#121A15] sm:text-4xl"
+          >
             Ways to help
           </h2>
           <p className="mt-4 max-w-md text-lg leading-relaxed text-[#4B5751]">
-            We&apos;re a community-run non-profit. Whether you have ten minutes
-            or a whole semester, there&apos;s something you can do.
+            We&apos;re a community-run research initiative. Whether you have ten
+            minutes or a whole semester, there&apos;s something concrete you can do.
           </p>
           <FadeIn delay={0.1} className="mt-10">
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -54,33 +60,42 @@ export function WaysToHelp() {
               width={640}
               height={480}
               loading="lazy"
-              className="w-full max-w-md rounded-xl"
+              className="w-full max-w-md rounded-xl border border-[#E4E7E0] bg-white p-2"
             />
           </FadeIn>
         </div>
 
-        <ul className="grid grid-cols-1 gap-4 self-start sm:grid-cols-2 lg:col-span-7">
+        <ol className="divide-y divide-[#E4E7E0] border-y border-[#E4E7E0] self-start lg:col-span-7">
           {WAYS.map((w, i) => (
             <li key={w.title}>
-              <FadeIn delay={i * 0.08} className="h-full">
+              <FadeIn delay={i * 0.06}>
                 <Link
                   href={w.href}
-                  className="group flex h-full flex-col rounded-xl border border-[#E4E7E0] bg-white p-6 transition-all duration-200 hover:-translate-y-1 hover:border-[#F2B33D] hover:shadow-[0_12px_30px_-12px_rgba(242,179,61,0.5)]"
+                  className="group grid grid-cols-1 gap-3 py-6 transition-colors hover:bg-white sm:grid-cols-[3rem_1fr_auto] sm:items-baseline sm:gap-6 sm:px-4"
                 >
-                  <span className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-[#F2B33D]/20 text-[#8A5A00] transition-transform duration-300 group-hover:-rotate-6 group-hover:scale-110">
-                    <w.icon className="h-5 w-5" aria-hidden="true" />
+                  <span className="font-mono text-xs font-semibold text-[#1F7A3D]">
+                    {w.step}
                   </span>
-                  <h3 className="mt-5 font-heading text-lg font-semibold text-[#121A15]">{w.title}</h3>
-                  <p className="mt-2 flex-1 leading-relaxed text-[#4B5751]">{w.body}</p>
-                  <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-[#1F7A3D]">
+                  <div>
+                    <h3 className="font-heading text-lg font-semibold text-[#121A15] group-hover:text-[#1F7A3D]">
+                      {w.title}
+                    </h3>
+                    <p className="mt-1 text-sm leading-relaxed text-[#4B5751]">
+                      {w.body}
+                    </p>
+                  </div>
+                  <span className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold text-[#1F7A3D]">
                     {w.cta}
-                    <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+                    <ArrowRight
+                      className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1"
+                      aria-hidden="true"
+                    />
                   </span>
                 </Link>
               </FadeIn>
             </li>
           ))}
-        </ul>
+        </ol>
       </div>
     </section>
   );

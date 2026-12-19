@@ -2,22 +2,21 @@ import React from "react";
 import { Database, HeartHandshake, Users } from "lucide-react";
 import { FadeIn } from "@/components/ui/MotionPrimitives";
 
-// ponytail: value wording is a draft, have the team confirm these commitments
 const VALUES = [
   {
     icon: Database,
-    title: "Open data",
-    body: "Every dataset we publish is free to download and reuse.",
+    title: "Open datasets",
+    body: "Every anonymised dataset and survey schema we publish is free to download and reuse.",
   },
   {
     icon: Users,
     title: "Community first",
-    body: "Built with student clubs, user groups and volunteers.",
+    body: "Built with university clubs, local Linux user groups, and volunteer reviewers.",
   },
   {
     icon: HeartHandshake,
-    title: "Non-profit",
-    body: "We don't sell data. What we learn goes back to the community.",
+    title: "Independent & transparent",
+    body: "No vendor agendas, no data sales. Methodology and limitations are published upfront.",
   },
 ];
 
@@ -42,7 +41,7 @@ export function Mission() {
                 </defs>
                 <circle cx="60" cy="60" r="58" fill="#F2B33D" />
                 <text className="font-heading" fontSize="10" fontWeight="700" fill="#121A15">
-                  <textPath href="#sticker-circle" textLength="274" lengthAdjust="spacing">NON-PROFIT · OPEN DATA · COMMUNITY · </textPath>
+                  <textPath href="#sticker-circle" textLength="274" lengthAdjust="spacing">INDEPENDENT · OPEN DATA · COMMUNITY · </textPath>
                 </text>
               </svg>
               <span className="absolute inset-0 flex items-center justify-center text-3xl">🐧</span>
