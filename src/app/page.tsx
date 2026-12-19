@@ -1,13 +1,17 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Partners } from "@/components/home/Partners";
 import { Mission } from "@/components/home/Mission";
+import { NonProfitImpact } from "@/components/home/NonProfitImpact";
 import { SurveyAnnouncement } from "@/components/home/SurveyAnnouncement";
 import { DistroWall } from "@/components/home/DistroWall";
+import { GallerySection } from "@/components/home/GallerySection";
 import { FeaturedResearch } from "@/components/research/FeaturedResearch";
 import { RecentResearch } from "@/components/home/RecentResearch";
+import { FaqSection } from "@/components/home/FaqSection";
+import { DonateSection } from "@/components/home/DonateSection";
 import { WaysToHelp } from "@/components/home/WaysToHelp";
 
 export default function HomePage() {
@@ -94,7 +98,7 @@ export default function HomePage() {
               </span>
               <span aria-hidden="true">·</span>
               <span>
-                Linux for everyone. An independent, community-run research initiative.
+                Linux for everyone. A pure non-profit research organization, run with the community.
               </span>
             </p>
           </div>
@@ -124,46 +128,20 @@ export default function HomePage() {
                 </span>
               </figcaption>
             </figure>
-
-            {/* Grounded Study Ledger Card */}
-            <div className="mt-4 rounded-lg border border-[#E4E7E0] bg-white p-4 shadow-sm sm:absolute sm:-bottom-6 sm:-left-6 sm:mt-0 sm:w-80">
-              <div className="flex items-center justify-between border-b border-[#E4E7E0] pb-2.5">
-                <span className="font-mono text-[11px] font-semibold tracking-wider text-[#1F7A3D] uppercase">
-                  Active Study • v0.9
-                </span>
-                <Link
-                  href="/research/bangladesh-linux-user-survey"
-                  className="inline-flex items-center gap-1 font-mono text-[11px] text-[#4B5751] hover:text-[#121A15] hover:underline"
-                >
-                  Protocol
-                  <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
-                </Link>
-              </div>
-              <dl className="mt-3 grid grid-cols-3 gap-2 font-mono text-xs">
-                <div>
-                  <dt className="text-[10px] text-[#6E7872] uppercase">Target</dt>
-                  <dd className="mt-0.5 font-semibold text-[#121A15]">n ≥ 1,000</dd>
-                </div>
-                <div>
-                  <dt className="text-[10px] text-[#6E7872] uppercase">Scope</dt>
-                  <dd className="mt-0.5 font-semibold text-[#121A15]">6 Divs</dd>
-                </div>
-                <div>
-                  <dt className="text-[10px] text-[#6E7872] uppercase">Data</dt>
-                  <dd className="mt-0.5 font-semibold text-[#1F7A3D]">Open CC0</dd>
-                </div>
-              </dl>
-            </div>
           </div>
         </div>
       </section>
 
       <Partners />
       <Mission />
+      <NonProfitImpact />
       <SurveyAnnouncement />
       <DistroWall />
+      <GallerySection />
       <FeaturedResearch />
       <RecentResearch />
+      <FaqSection />
+      <DonateSection />
       <WaysToHelp />
     </>
   );

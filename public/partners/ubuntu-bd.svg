@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="436"
+   height="436"
+   viewBox="0 0 115.35833 115.35833"
+   version="1.1"
+   id="svg8"
+   inkscape:version="0.92.5 (2060ec1f9f, 2020-04-08)"
+   sodipodi:docname="Ubuntu BD Logo.svg">
+  <title
+     id="title44">Ubuntu BD Logo</title>
+  <defs
+     id="defs2">
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter5342"
+       x="-0.0264"
+       width="1.0528001"
+       y="-0.0264"
+       height="1.0528001">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="4.5471918"
+         id="feGaussianBlur5344" />
+    </filter>
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter1068"
+       x="-0.048000086"
+       width="1.0960002"
+       y="-0.047999915"
+       height="1.0959998">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="4.7094557"
+         id="feGaussianBlur1070" />
+    </filter>
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter1009"
+       x="-0.035473637"
+       width="1.0709473"
+       y="-0.034151472"
+       height="1.0683029">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="2.7808375"
+         id="feGaussianBlur1011" />
+    </filter>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.4"
+     inkscape:cx="255.8462"
+     inkscape:cy="192.4109"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     units="px"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     showborder="false"
+     inkscape:window-width="1920"
+     inkscape:window-height="1016"
+     inkscape:window-x="0"
+     inkscape:window-y="27"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>Ubuntu BD Logo</dc:title>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Rifat Hasan Jihan</dc:title>
+          </cc:Agent>
+        </dc:creator>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-81.520897,-163.62077)">
+    <g
+       transform="matrix(0.26458333,0,0,0.26458333,81.520897,163.0916)"
+       id="g5366">
+      <path
+         d="m 424.29434,220.39107 c 0,114.15621 -92.53038,206.69565 -206.68617,206.69565 -114.15579,0 -206.69491,-92.53944 -206.69491,-206.69565 0,-114.1489 92.54059,-206.685421 206.69491,-206.685421 114.15579,0 206.68617,92.535071 206.68617,206.685421 z"
+         id="path2-6"
+         inkscape:connector-curvature="0"
+         style="opacity:1;vector-effect:none;fill:#000300;fill-opacity:1;stroke-width:1.45832205;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;filter:url(#filter5342)" />
+      <path
+         d="m 424.29434,220.39107 c 0,114.15621 -92.53038,206.69565 -206.68617,206.69565 -114.15579,0 -206.69491,-92.53944 -206.69491,-206.69565 0,-114.1489 92.54059,-206.685424 206.69491,-206.685424 114.15579,0 206.68617,92.535074 206.68617,206.685424 z"
+         id="path2"
+         inkscape:connector-curvature="0"
+         style="opacity:1;vector-effect:none;fill:#008000;fill-opacity:1;stroke-width:1.45832205;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path833"
+         d="M 335.33997,220.39617 A 117.73618,117.7366 0 0 1 217.60379,338.13277 117.73618,117.7366 0 0 1 99.867606,220.39617 117.73618,117.7366 0 0 1 217.60379,102.65957 117.73618,117.7366 0 0 1 335.33997,220.39617 Z"
+         style="fill:#1a1a1a;fill-opacity:1;stroke:none;stroke-width:5.33590651;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill;filter:url(#filter1068)" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path833-5"
+         d="M 335.33997,220.39617 A 117.73618,117.7366 0 0 1 217.60379,338.13277 117.73618,117.7366 0 0 1 99.867606,220.39617 117.73618,117.7366 0 0 1 217.60379,102.65957 117.73618,117.7366 0 0 1 335.33997,220.39617 Z"
+         style="fill:#d40000;fill-opacity:1;stroke:none;stroke-width:5.33590651;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" />
+      <path
+         transform="matrix(1.8062258,0,0,1.8062322,-38.396198,-35.603813)"
+         d="m 68.176,141.728 c 0,10.064 -8.159,18.225 -18.23,18.225 -10.059,0 -18.218,-8.16 -18.218,-18.225 0,-10.06 8.159,-18.219 18.218,-18.219 10.071,0 18.23,8.159 18.23,18.219 z m 103.674,88.606 c 5.033,8.709 16.173,11.696 24.889,6.67 8.715,-5.033 11.701,-16.179 6.669,-24.895 -5.032,-8.715 -16.173,-11.695 -24.888,-6.663 -8.716,5.033 -11.702,16.173 -6.67,24.888 z M 203.407,71.352 c 5.032,-8.717 2.052,-19.86 -6.669,-24.887 -8.71,-5.032 -19.855,-2.046 -24.889,6.667 -5.032,8.715 -2.046,19.857 6.67,24.889 8.716,5.032 19.862,2.046 24.888,-6.669 z m -61.672,18.413 c 27.153,0 49.434,20.814 51.761,47.364 l 26.372,-0.416 c -1.252,-19.727 -9.809,-37.469 -22.995,-50.551 -6.98,2.693 -15.079,2.327 -22.066,-1.71 -6.992,-4.037 -11.359,-10.871 -12.514,-18.275 -6.554,-1.78 -13.448,-2.733 -20.558,-2.733 -12.471,0 -24.259,2.916 -34.727,8.103 L 119.84,94.59 c 6.65,-3.09 14.077,-4.825 21.895,-4.825 z m -51.969,51.963 c 0,-17.577 8.734,-33.121 22.097,-42.52 L 98.323,76.574 c -15.684,10.474 -27.367,26.451 -32.296,45.183 5.833,4.697 9.57,11.897 9.57,19.972 0,8.08 -3.738,15.28 -9.57,19.978 4.929,18.731 16.612,34.708 32.296,45.188 l 13.54,-22.634 C 98.5,174.855 89.766,159.317 89.766,141.728 Z m 51.969,51.973 c -7.817,0 -15.244,-1.734 -21.895,-4.83 l -12.832,23.043 c 10.468,5.191 22.255,8.104 34.727,8.104 7.109,0 14.004,-0.946 20.558,-2.729 1.154,-7.409 5.521,-14.243 12.514,-18.273 6.987,-4.037 15.086,-4.404 22.066,-1.711 13.187,-13.088 21.743,-30.83 22.995,-50.557 l -26.372,-0.409 c -2.328,26.543 -24.608,47.362 -51.761,47.362 z"
+         id="path4"
+         inkscape:connector-curvature="0"
+         style="fill:#1a1a1a;filter:url(#filter1009)" />
+      <path
+         d="m 84.745051,220.38986 c 0,18.17792 -14.73699,32.91858 -32.927494,32.91858 -18.168827,0 -32.905823,-14.73886 -32.905823,-32.91858 0,-18.1707 14.736998,-32.90775 32.905823,-32.90775 18.190505,0 32.927494,14.73705 32.927494,32.90775 z M 272.0037,380.43287 c 9.09075,15.73048 29.21211,21.12569 44.95517,12.04757 15.74126,-9.09077 21.13463,-29.22303 12.04571,-44.96615 -9.08892,-15.74132 -29.21208,-21.12389 -44.95334,-12.03493 -15.74307,9.09077 -21.13646,29.2122 -12.04754,44.95351 z M 329.00277,93.274469 c 9.08893,-15.74493 3.70639,-35.87177 -12.0457,-44.9517 -15.73223,-9.08896 -35.86262,-3.69555 -44.95517,12.04215 -9.08893,15.74131 -3.69554,35.86635 12.04753,44.955311 15.74307,9.08895 35.87526,3.69555 44.95334,-12.045761 z M 217.60922,126.53261 c 49.04444,0 89.28897,37.59492 93.49206,85.55039 l 47.63377,-0.7514 c -2.26138,-35.63154 -17.71726,-67.67771 -41.53414,-91.30684 -12.60747,4.86418 -27.23609,4.2031 -39.8562,-3.08866 -12.62912,-7.29175 -20.51692,-19.635541 -22.6031,-33.008881 -11.83801,-3.21509 -24.29013,-4.93643 -37.13239,-4.93643 -22.52545,0 -43.81723,5.26697 -62.72481,14.6359 l 23.1775,41.620991 c 12.01139,-5.58125 25.42624,-8.71507 39.54731,-8.71507 z m -93.86775,93.85725 c 0,-31.74815 15.77558,-59.82422 39.91218,-76.801 l -24.45631,-40.88225 c -28.32883,18.91847 -49.43098,47.77664 -58.333868,81.61098 10.535721,8.48388 17.285584,21.48875 17.285584,36.07407 0,14.59436 -6.751675,27.59923 -17.285584,36.08491 8.90289,33.83254 30.005038,62.69071 58.333868,81.62002 l 24.45631,-40.88226 c -24.1366,-16.98942 -39.91218,-45.05465 -39.91218,-76.82447 z m 93.86775,93.8753 c -14.11926,0 -27.53411,-3.132 -39.54731,-8.7241 l -23.1775,41.62101 c 18.90758,9.37615 40.19755,14.63771 62.72481,14.63771 12.84045,0 25.29438,-1.7087 37.13239,-4.92921 2.08438,-13.38237 9.97218,-25.72617 22.6031,-33.00528 12.62011,-7.29176 27.24873,-7.95465 39.8562,-3.09046 23.81869,-23.63997 39.27276,-55.68614 41.53414,-91.31769 l -47.63377,-0.73875 c -4.20489,47.94283 -44.44762,85.54677 -93.49206,85.54677 z"
+         id="path4-3"
+         inkscape:connector-curvature="0"
+         style="fill:#ffffff;stroke-width:1.806229" />
+    </g>
+  </g>
+</svg>

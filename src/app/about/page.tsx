@@ -118,16 +118,16 @@ export default function AboutPage() {
       <section className="grid grid-cols-1 gap-6 py-12 md:grid-cols-2">
         <FadeIn className="rounded-xl border border-[#E4E7E0] bg-white p-7">
           <p className="font-mono text-xs font-semibold text-[#1F7A3D] uppercase">
-            Legal Status
+            Non-Profit Identity
           </p>
           <h3 className="mt-2 font-heading text-lg font-semibold text-[#121A15]">
-            Independent &amp; community-run
+            Pure non-profit &amp; community-run
           </h3>
           <p className="mt-2 text-sm leading-relaxed text-[#4B5751]">
-            TuxStats is an independent research initiative. It is not a
-            commercial vendor, and it does not claim to be a registered NGO,
-            foundation, charity, or legal non-profit entity. If formal
-            registration is established later, it will be documented here.
+            TuxStats is a pure non-profit Linux and open-source research
+            organization. We do not sell data, run paid telemetry, or operate
+            for commercial profit. All grants, donations, and expenses are
+            documented transparently.
           </p>
         </FadeIn>
 

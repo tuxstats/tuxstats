@@ -41,7 +41,7 @@ export function Mission() {
                 </defs>
                 <circle cx="60" cy="60" r="58" fill="#F2B33D" />
                 <text className="font-heading" fontSize="10" fontWeight="700" fill="#121A15">
-                  <textPath href="#sticker-circle" textLength="274" lengthAdjust="spacing">INDEPENDENT · OPEN DATA · COMMUNITY · </textPath>
+                  <textPath href="#sticker-circle" textLength="274" lengthAdjust="spacing">NON-PROFIT · OPEN DATA · COMMUNITY · </textPath>
                 </text>
               </svg>
               <span className="absolute inset-0 flex items-center justify-center text-3xl">🐧</span>

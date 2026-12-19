@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="180" height="48" viewBox="0 0 180 48"><rect x="1" y="9" width="30" height="30" rx="6" fill="none" stroke="#121A15" stroke-width="2"/><text x="16" y="29" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#121A15">LB</text><text x="42" y="30" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15" font-weight="600" fill="#121A15">Linux Bangla</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="195" height="48" viewBox="0 0 195 48" fill="none">
+  <rect x="7" y="8" width="32" height="32" rx="8" fill="#1F7A3D"/>
+  <circle cx="23" cy="24" r="9.5" fill="#D72638"/>
+  <path d="M18 24.5L21.5 28L28.5 20.5" stroke="#FBFBF8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="48" y="23" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="-0.02em" fill="#121A15">Linux Bangla</text>
+  <text x="48" y="36" font-family="ui-monospace, monospace" font-size="10" font-weight="500" fill="#6E7872">OPEN SOURCE COMMUNITY</text>
+</svg>
